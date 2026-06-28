@@ -62,6 +62,9 @@ The program displays the solved Sudoku grid after successfully finding a valid s
 * Difficulty Level Selection
 * Input Validation for Invalid Puzzles
 
+## Screenshot
+Output Screenshot added
+
 ## Author
 
 **Saurbhi Shashi**
